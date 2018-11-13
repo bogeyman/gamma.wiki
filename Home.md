@@ -21,5 +21,7 @@ Hier werden alle Informationen zur Heizungssteuerung Körting NT-matic KB2B und 
 # Kompatible Geräte #
 - Körting NT-matic KB2B
 - Ungesichert: Körting, EBV, Hoval Toptronic, Typen Gamma 2B, 23B, 233B, 22B, 223B oder 2233B
+# zu untersuchen:
+- THETA 23B
 
 Scheinen äußerlich Baugleich zu sein, müssen innen nicht baugleich sein(!), können aber auch andere Firmware Versionen haben. Die Version wird für kurze Zeit nach dem Strom Einschalten im Display angezeigt. Auch die Raumstation RS-10 gibt es in verschiedenen Versionen.
