@@ -97,6 +97,9 @@ Als Algorithmus wird CCITT KERMIT verwendet
 + `Init-value: 0x0000`
 + `XOR-out: 0x0000`
 
+Zum ausprobieren: https://www.lammertbies.nl/comm/info/crc-calculation.html oder https://www.tahapaksu.com/crc/ öffnen und HEX als Modus auswählen, "10200905004113141780150108" als Nachricht eintragen und die Checksumme berechnen lassen. Der Wert bei der Kermit Variante sollte "0x5F2F" annehmen...
+
+
 ## Addressen
 
 Laut der Anleitung kann man an der Heizungssteuerung eine Bus-Adresse zwischen 1 und 5 einstellen, Default ist 1. Zusätzlich gibt es ein festes Schema für 16 Mischerkreisläufe. Das müsste dann auch in den verbleibenden unbekannten Bytes (`10 20`) im Header als Sende- und Empfanges-Adresse auftauchen. Da nur die durch die Checksumme abgesichert ist, ist das der aussichtsreiche Kandidat. Gefunden wurden bisher folgende Kombinationen: `10 20`, `10 ff`, `10 aa`, `21 aa`, `23 aa`, `21 10`,  `21 20`, `23 10`, `23 20`. 
